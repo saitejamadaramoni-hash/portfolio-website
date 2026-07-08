@@ -1,0 +1,334 @@
+/* ===========================
+   Google Font
+=========================== */
+
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+html{
+    scroll-behavior:smooth;
+}
+
+body{
+    background:#f5f7fb;
+    color:#333;
+    line-height:1.6;
+}
+
+/* ===========================
+Header
+=========================== */
+
+header{
+    position:fixed;
+    width:100%;
+    top:0;
+    left:0;
+    z-index:1000;
+    background:rgba(255,255,255,.95);
+    box-shadow:0 2px 10px rgba(0,0,0,.1);
+}
+
+nav{
+    width:90%;
+    margin:auto;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:18px 0;
+}
+
+.logo h2{
+    color:#2563eb;
+}
+
+nav ul{
+    display:flex;
+    list-style:none;
+}
+
+nav ul li{
+    margin-left:25px;
+}
+
+nav ul li a{
+    text-decoration:none;
+    color:#333;
+    font-weight:500;
+    transition:.3s;
+}
+
+nav ul li a:hover{
+    color:#2563eb;
+}
+
+/* ===========================
+Hero Section
+=========================== */
+
+.hero{
+    min-height:100vh;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    width:90%;
+    margin:auto;
+    padding-top:100px;
+}
+
+.hero-text{
+    flex:1;
+}
+
+.hero-text h3{
+    color:#2563eb;
+}
+
+.hero-text h1{
+    font-size:52px;
+    margin:15px 0;
+}
+
+.hero-text h2{
+    color:#555;
+    margin-bottom:20px;
+}
+
+.hero-text p{
+    max-width:550px;
+    margin-bottom:30px;
+}
+
+.hero-image{
+    flex:1;
+    text-align:center;
+}
+
+.hero-image img{
+    width:350px;
+    height:350px;
+    border-radius:50%;
+    object-fit:cover;
+    border:8px solid #2563eb;
+    box-shadow:0 20px 40px rgba(0,0,0,.2);
+}
+
+/* ===========================
+Buttons
+=========================== */
+
+.btn{
+    display:inline-block;
+    padding:12px 28px;
+    background:#2563eb;
+    color:white;
+    text-decoration:none;
+    border-radius:40px;
+    margin-right:15px;
+    transition:.3s;
+}
+
+.btn:hover{
+    transform:translateY(-4px);
+    background:#1d4ed8;
+}
+
+.secondary{
+    background:#111827;
+}
+
+/* ===========================
+Sections
+=========================== */
+
+section{
+    padding:80px 10%;
+}
+
+.title{
+    text-align:center;
+    font-size:36px;
+    color:#2563eb;
+    margin-bottom:40px;
+}
+
+/* ===========================
+Cards
+=========================== */
+
+.card,
+.project-card,
+.timeline-box{
+    background:white;
+    padding:30px;
+    border-radius:15px;
+    box-shadow:0 10px 25px rgba(0,0,0,.08);
+    transition:.3s;
+}
+
+.card:hover,
+.project-card:hover,
+.timeline-box:hover{
+    transform:translateY(-8px);
+}
+
+/* ===========================
+Skills
+=========================== */
+
+.skill{
+    margin-bottom:25px;
+}
+
+.skill p{
+    margin-bottom:8px;
+    font-weight:600;
+}
+
+.progress{
+    width:100%;
+    background:#ddd;
+    border-radius:30px;
+    overflow:hidden;
+    height:15px;
+}
+
+.progress div{
+    height:15px;
+    border-radius:30px;
+}
+
+.python{
+    width:90%;
+    background:#2563eb;
+}
+
+.html{
+    width:85%;
+    background:#2563eb;
+}
+
+.css{
+    width:80%;
+    background:#2563eb;
+}
+
+.js{
+    width:75%;
+    background:#2563eb;
+}
+
+.devops{
+    width:60%;
+    background:#2563eb;
+}
+
+/* ===========================
+Timeline
+=========================== */
+
+.timeline{
+    border-left:4px solid #2563eb;
+    padding-left:25px;
+}
+
+/* ===========================
+Contact
+=========================== */
+
+#contact p{
+    margin:12px 0;
+    font-size:18px;
+}
+
+#contact i{
+    color:#2563eb;
+    margin-right:10px;
+}
+
+#contact a{
+    text-decoration:none;
+    color:#333;
+}
+
+#contact a:hover{
+    color:#2563eb;
+}
+
+/* ===========================
+Footer
+=========================== */
+
+footer{
+    background:#111827;
+    color:white;
+    text-align:center;
+    padding:25px;
+}
+
+/* ===========================
+Dark Mode
+=========================== */
+
+.dark{
+    background:#111827;
+    color:white;
+}
+
+.dark header{
+    background:#1f2937;
+}
+
+.dark nav ul li a{
+    color:white;
+}
+
+.dark .card,
+.dark .project-card,
+.dark .timeline-box{
+    background:#1f2937;
+    color:white;
+}
+
+/* ===========================
+Responsive
+=========================== */
+
+@media(max-width:900px){
+
+.hero{
+    flex-direction:column-reverse;
+    text-align:center;
+}
+
+.hero-text h1{
+    font-size:38px;
+}
+
+.hero-image img{
+    width:250px;
+    height:250px;
+    margin-bottom:30px;
+}
+
+nav{
+    flex-direction:column;
+}
+
+nav ul{
+    flex-wrap:wrap;
+    justify-content:center;
+    margin-top:15px;
+}
+
+nav ul li{
+    margin:10px;
+}
+
+}
